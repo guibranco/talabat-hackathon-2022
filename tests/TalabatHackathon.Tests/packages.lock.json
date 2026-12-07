@@ -30,6 +30,17 @@
           "Microsoft.TestPlatform.TestHost": "18.12.0"
         }
       },
+      "Microsoft.SourceLink.GitHub": {
+        "type": "Direct",
+        "requested": "[11.0.100, )",
+        "resolved": "11.0.100",
+        "contentHash": "aBHHGAxLog2OC1nbXyCFyfy1lG9qwYO/COBPc/5cJEqbXpiznmz+wxLU+TVrI+2LzQYFSKpn7pk+RHtx9eHe9w==",
+        "dependencies": {
+          "Microsoft.Build.Tasks.Git": "11.0.100",
+          "Microsoft.SourceLink.Common": "11.0.100",
+          "System.IO.Hashing": "11.0.0"
+        }
+      },
       "NSubstitute": {
         "type": "Direct",
         "requested": "[6.2.0, )",
@@ -52,14 +63,14 @@
       },
       "xunit.runner.visualstudio": {
         "type": "Direct",
-        "requested": "[4.0.1, )",
-        "resolved": "4.0.1",
-        "contentHash": "8CoAaZkniVekR1ycJyxn+hOz+6ZQCDPcoIsIs6ujd4WyFcBMlxGNU15Qb8Uxd4iO4UmOuETb0M6vzBbwX/mfLA=="
+        "requested": "[4.0.2, )",
+        "resolved": "4.0.2",
+        "contentHash": "zRaPcOvd5MTEJlYqRVf4J3zgr2yNL/QDUV13hNJAumjHOwEXvAnSBqSoWTkILdFXbWyQ+VJki7eTWoLJwv5AhQ=="
       },
       "AWSSDK.Core": {
         "type": "Transitive",
-        "resolved": "4.1.0.1",
-        "contentHash": "uihRnwZ5cljEk1g+SV6Bj7esrdZTS05sV5oKpKzAzja79hqqvfi8r6rP9UNt+cUvsT3VHu8YfKuK1fgGEIcs9Q==",
+        "resolved": "4.1.1.2",
+        "contentHash": "RETCWprYHiCwwL6mgLnhCF/w7gwpHaGVIKU+Th+xDs0yzs2b7rgz09nicLT5+k0qm7OJxze6fqiU4ZdmC3tu5A==",
         "dependencies": {
           "AWSSDK.Extensions.Numerics": "[4.1.0, 5.0.0)",
           "System.IO.Hashing": "11.0.0"
@@ -67,10 +78,10 @@
       },
       "AWSSDK.Extensions.CborProtocol": {
         "type": "Transitive",
-        "resolved": "4.1.0",
-        "contentHash": "9+fPrnpO+cESoGzHIO3feMoQttZ8RB/DFy3ZtF6jR4LvyQ0jqHl8P4Id2o9rQWcFyuxpbrElUEQWh4Fm5uCizA==",
+        "resolved": "4.1.0.2",
+        "contentHash": "gyRY7PIeChytcB090K1t6gIQUfrvnH2as4x2K0Ki99j8b5QqRrg9M06JHa9R+tP9jyyJzAEcLEKLAttNP7qlgg==",
         "dependencies": {
-          "AWSSDK.Core": "4.1.0",
+          "AWSSDK.Core": "4.1.1.1",
           "System.Formats.Cbor": "11.0.0"
         }
       },
@@ -81,19 +92,19 @@
       },
       "AWSSDK.Polly": {
         "type": "Transitive",
-        "resolved": "4.1.0",
-        "contentHash": "ArMQsp3Q7kRWnfLylnNLbSZgRrbnaVGC2UzirbzHA8b+4X/ODY/mdDXowMMmqUBKxJ8lxDiCJ/XIxhtmLAoD1w==",
+        "resolved": "4.1.1",
+        "contentHash": "MWy0vfH9poC0v9bGYYD2fxaunbLqDxyHmzWV9Kbul7SV4+SrF8qJN7tc0coLVhDXkT2bDCkOxFzlcnXY0dSFfA==",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.0, 5.0.0)"
+          "AWSSDK.Core": "[4.1.1.2, 5.0.0)"
         }
       },
       "AWSSDK.Translate": {
         "type": "Transitive",
-        "resolved": "4.1.0",
-        "contentHash": "hnrWQDOyiaozi16TFOQ7FhUbbIsW9KCY8pQ2wh0Af3oLmiDVGkE06YFanNrc4L/ByDV6DiWIPmX8WL1fgjRVVA==",
+        "resolved": "4.1.0.2",
+        "contentHash": "zVojVI2lWYkCEHQzf2E8Huq1QEisucaHzYCbDORcpexCrlVJ8A/lHbglaAv7X9CwvN/f/za1AwgPDxkvUkuMlg==",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.0, 5.0.0)",
-          "AWSSDK.Extensions.CborProtocol": "[4.1.0, 5.0.0)"
+          "AWSSDK.Core": "[4.1.1.1, 5.0.0)",
+          "AWSSDK.Extensions.CborProtocol": "[4.1.0.2, 5.0.0)"
         }
       },
       "Castle.Core": {
@@ -115,6 +126,14 @@
         "contentHash": "p45pSXCJPbx+p9gFNNQPUC547KpqP5cRJke6aygq/M7UzCrJNmJNqD+65pIpY4muYbINqlgrC47h1oc0WbuP1g==",
         "dependencies": {
           "Microsoft.AspNetCore.Mvc.Versioning": "5.1.0"
+        }
+      },
+      "Microsoft.Build.Tasks.Git": {
+        "type": "Transitive",
+        "resolved": "11.0.100",
+        "contentHash": "juE7HH7MfWolKodshqdxaJjFK3A4wp/UqMN69sVtBBU2hT2Bs1vwjAy0dwdsIUFlff0jEOqT7qcXQiD8l3+z3A==",
+        "dependencies": {
+          "System.IO.Hashing": "11.0.0"
         }
       },
       "Microsoft.CodeCoverage": {
@@ -141,6 +160,11 @@
         "type": "Transitive",
         "resolved": "3.11.0",
         "contentHash": "kvQz+mL/fnDw2VaE8zMyQhbMv7FmOYUydIhCVNKxQdrLu9XiMT/07DHwJ5YkRO2uzcxTFvMAKFKKywxoyLKHcA=="
+      },
+      "Microsoft.SourceLink.Common": {
+        "type": "Transitive",
+        "resolved": "11.0.100",
+        "contentHash": "7BbbX7EWxjEEU1Evc5hPF7aoncC/qq0avTgyUQN7fXXexWbfy4PgDFd35U90wdomwBGkn1zaYTW7kdwxiVdtnQ=="
       },
       "Microsoft.TestPlatform.ObjectModel": {
         "type": "Transitive",
@@ -259,9 +283,9 @@
       "talabathackathon.api": {
         "type": "Project",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.0.1, )",
-          "AWSSDK.Polly": "[4.1.0, )",
-          "AWSSDK.Translate": "[4.1.0, )",
+          "AWSSDK.Core": "[4.1.1.2, )",
+          "AWSSDK.Polly": "[4.1.1, )",
+          "AWSSDK.Translate": "[4.1.0.2, )",
           "Microsoft.AspNetCore.Mvc.Versioning": "[5.1.0, )",
           "Microsoft.AspNetCore.Mvc.Versioning.ApiExplorer": "[5.1.0, )",
           "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": "[1.23.0, )",
