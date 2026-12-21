@@ -20,7 +20,7 @@
   <ItemGroup Condition="'$(MSBuildProjectExtension)' != '.dcproj'">
     <PackageReference
       Include="Microsoft.SourceLink.GitHub"
-      Version="11.0.100"
+      Version="11.0.101"
       PrivateAssets="All"
       Condition="'$(GITHUB_ACTIONS)' == 'true'"
     />
